@@ -4,14 +4,14 @@ plugins {
 
 android {
     namespace = "com.hyperpasskeyfix.aosp"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.hyperpasskeyfix.aosp"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        targetSdk = 37
+        versionCode = 101
+        versionName = "1.0.1"
 
         ndk {
             abiFilters += "arm64-v8a"
